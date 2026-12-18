@@ -1,0 +1,29 @@
+{
+  "name": "vox-frontend-tests",
+  "version": "1.0.0",
+  "description": "dev-only harness for the VOX web UI (the app itself needs no npm)",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test:frontend": "node tests/frontend_smoke.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Nischith7102005/ai_voice_chat.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Nischith7102005/ai_voice_chat/issues"
+  },
+  "homepage": "https://github.com/Nischith7102005/ai_voice_chat#readme",
+  "dependencies": {
+    "happy-dom": "^21.0.4",
+    "ws": "^8.23.3"
+  },
+  "type": "module",
+  "private": true
+}
